@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "description": "Domain-Registry für fluentcart-germanized (Karo-Briefings & Scope-Erkennung).",
+  "domains": {
+    "core": {
+      "name": "fluentcart-germanized Core",
+      "description": "Standard-Domäne für fluentcart-germanized.",
+      "includes": [
+        "Quellcode, Tests und Konfiguration dieses Repos"
+      ],
+      "excludes": [
+        "Echte Produktionsdaten und Secrets"
+      ]
+    }
+  }
+}
